@@ -123,3 +123,7 @@ cargo build --release --target x86_64-pc-windows-gnu --bin glassmeter
 `cargo test --lib` runs the tests on any system. `cargo run --release --bin preview -- skins screenshots` draws the preview pictures.
 
 Source layout: `src/ini.rs` reads skin files, `src/engine.rs` holds variables and measures, `src/render.rs` lays out and draws meters, `src/calc.rs` evaluates formulas, `src/win/` is the Windows app (tray, skin windows, system readings, music, taskbar, helper), and `tap/` is the Windows 11 helper.
+
+## Download
+
+[**Glassmeter.exe**](downloads/Glassmeter.exe) (2.3M). Download it on Windows and run it. If SmartScreen warns you, choose More info, then Run anyway.
