@@ -1,0 +1,12 @@
+# Rust build outputs
+target/
+**/target/
+*.exe
+*.pdb
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+res/GlassmeterTap.dll
